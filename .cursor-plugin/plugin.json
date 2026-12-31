@@ -1,0 +1,25 @@
+{
+  "name": "sendstreak",
+  "displayName": "SendStreak",
+  "version": "1.0.0",
+  "description": "Send transactional emails and manage templates, contacts and automations, through the email provider you already use.",
+  "author": {
+    "name": "SendStreak",
+    "email": "support@sendstreak.com"
+  },
+  "homepage": "https://www.sendstreak.com/documentation/guides/mcp-server/",
+  "repository": "https://github.com/sendstreak/sendstreak-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "sendstreak",
+    "email",
+    "transactional-email",
+    "email-templates",
+    "email-automation",
+    "contacts",
+    "smtp",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

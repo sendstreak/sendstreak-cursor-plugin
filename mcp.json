@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sendstreak": {
+      "type": "http",
+      "url": "https://api.sendstreak.com/mcp"
+    }
+  }
+}
