@@ -10,7 +10,7 @@
   "homepage": "https://www.sendstreak.com/documentation/guides/mcp-server/",
   "repository": "https://github.com/sendstreak/sendstreak-cursor-plugin",
   "license": "MIT",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "keywords": [
     "sendstreak",
     "email",
